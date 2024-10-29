@@ -41,9 +41,9 @@ This application follows the Model-View-Controller (MVC) pattern:
 * **Database**: MongoDB Atlas
 * **Collection**: tasks
 * **Schema**: Each task document includes:
-* * **title**: String - The title of the task.
-* * **completed**: Boolean - Status of the task (default: false).
-* * **createdAt**: Date - Creation timestamp.
+  * **title**: String - The title of the task.
+  * **completed**: Boolean - Status of the task (default: false).
+  * **createdAt**: Date - Creation timestamp.
 
 **API Endpoints**
 * **GET /api/tasks**: Retrieve all tasks.
