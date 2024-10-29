@@ -3,7 +3,7 @@
 The To-Do App is a simple web application for managing tasks, allowing users to create, read, update, and delete tasks using a MongoDB database for data storage.
 
 ### Technologies Used
-** Node.js**: JavaScript runtime for the server-side.
+**Node.js**: JavaScript runtime for the server-side.
 * **Express.js**: Framework for building RESTful APIs.
 * **MongoDB**: NoSQL database for storing tasks.
 * **Mongoose**: ODM library for MongoDB and Node.js.
